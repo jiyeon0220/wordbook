@@ -1,0 +1,182 @@
+/* ===== 1. 페이지 전체 ===== */
+* {
+  box-sizing: border-box; /* 크기 계산을 쉽게: 테두리·안쪽 여백까지 포함한 크기로 */
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  background: #f6f4ef; /* 연한 베이지 배경 */
+  color: #2f2b26;      /* 기본 글자색 */
+}
+
+/* ===== 2. 맨 위 머리말 ===== */
+.app-header {
+  background: #ffffff;
+  border-bottom: 1px solid #e6e1d8;
+  padding: 16px 24px;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 18px;
+  color: #4a7a52;
+  text-decoration: none; /* 링크 밑줄 없애기 */
+}
+
+/* ===== 3. 가운데 정렬된 본문 ===== */
+.container {
+  max-width: 560px;   /* 너무 넓어지지 않게 */
+  margin: 32px auto;  /* 위아래 32px, 좌우 auto → 가운데 정렬 */
+  padding: 0 16px;
+}
+
+h1 {
+  font-size: 26px;
+  margin: 0 0 20px;
+}
+
+h2 {
+  font-size: 16px;
+  margin: 0 0 12px;
+}
+
+/* ===== 4. 카드 (흰 상자) ===== */
+.card {
+  background: #ffffff;
+  border: 1px solid #e6e1d8;
+  border-radius: 12px; /* 모서리 둥글게 */
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+/* ===== 5. 입력창과 버튼 ===== */
+input {
+  padding: 10px 12px;
+  border: 1px solid #d8d2c6;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4a7a52; /* 입력 중일 때 초록 테두리 */
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #4a7a52;
+  color: #ffffff;
+  font-size: 14px;
+  cursor: pointer; /* 마우스를 올리면 손가락 모양 */
+}
+
+button:hover {
+  background: #3d6644; /* 마우스를 올리면 조금 진하게 */
+}
+
+.add-row {
+  display: flex; /* 안의 요소들을 가로로 나란히 */
+  gap: 8px;      /* 요소 사이 간격 */
+}
+
+.add-row input {
+  flex: 1;       /* 남는 공간을 입력창 두 개가 나눠 가짐 */
+  min-width: 0;
+}
+
+/* ===== 6. 목록 위쪽 (개수 + 검색) ===== */
+.list-header {
+  display: flex;
+  justify-content: space-between; /* 개수는 왼쪽, 검색은 오른쪽 */
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.count {
+  margin: 0;
+  color: #7a7268;
+  font-size: 14px;
+}
+
+.search {
+  width: 200px;
+}
+
+/* ===== 7. 단어 목록 ===== */
+.word-list {
+  list-style: none; /* 목록 앞의 점 없애기 */
+  margin: 0;
+  padding: 0;
+}
+
+.word-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 4px;
+  border-bottom: 1px solid #efebe3; /* 단어 사이 구분선 */
+}
+
+.word-item:last-child {
+  border-bottom: none; /* 마지막 단어 밑에는 선 없음 */
+}
+
+.word-english {
+  min-width: 100px;
+  font-weight: 600;
+  color: #2f2b26;
+  text-decoration: none;
+}
+
+.word-english:hover {
+  color: #4a7a52;
+  text-decoration: underline;
+}
+
+.word-korean {
+  flex: 1; /* 뜻이 남는 공간을 차지 → 삭제 버튼은 맨 오른쪽으로 */
+  color: #5c554c;
+}
+
+.delete-button {
+  padding: 6px 10px;
+  background: transparent;
+  color: #b4554b;
+}
+
+.delete-button:hover {
+  background: #fbeeec;
+}
+
+.empty {
+  margin: 16px 0 0;
+  text-align: center;
+  color: #9a9287;
+}
+
+/* ===== 8. 단어 상세 화면 ===== */
+.back-link {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: #7a7268;
+  text-decoration: none;
+}
+
+.back-link:hover {
+  color: #4a7a52;
+}
+
+.detail-card h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.detail-card p {
+  margin: 0;
+  font-size: 18px;
+  color: #5c554c;
+}

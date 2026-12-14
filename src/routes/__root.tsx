@@ -8,9 +8,8 @@ export const Route = createRootRoute({
 function RootComponent() {
   return (
     <React.Fragment>
-      <header>
-        <Link to="/">단어장</Link>
-        <hr />
+      <header className="app-header">
+        <Link to="/" className="logo">📖 단어장</Link>
       </header>
       <Outlet />
     </React.Fragment>
